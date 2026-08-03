@@ -1,5 +1,5 @@
 # my-first-github-repository
 It is my first GitHub repository. Let's get started with GitHub
 
-This file was modified manually during conflicts resolution  
+README.md file was just edited manually. This file was modified locally  
 
